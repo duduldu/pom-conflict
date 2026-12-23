@@ -1,0 +1,14 @@
+[INFO] Scanning for projects...
+[INFO] --- maven-dependency-plugin:3.6.0:tree (default-cli) @ demo ---
+[INFO] com.example:demo:jar:1.0.0
+[INFO] +- org.springframework:spring-core:jar:5.3.20:compile
+[INFO] |  \- commons-logging:commons-logging:jar:1.2:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.15.2:compile
+[INFO] +- com.example:legacy-client:jar:1.0.0:compile
+[INFO] |  \- (com.fasterxml.jackson.core:jackson-databind:jar:2.13.3:compile - omitted for conflict with 2.15.2)
+[INFO] +- org.slf4j:slf4j-api:jar:1.7.36:compile (version managed from 1.7.30)
+[INFO] |  \- (org.slf4j:slf4j-api:jar:1.7.30:compile - omitted for duplicate)
+[INFO] +- org.apache.commons:commons-lang3:jar:3.12.0:test
+[INFO] \- org.junit.jupiter:junit-jupiter:jar:5.9.2:test
+[INFO]    \- org.junit.platform:junit-platform-commons:jar:1.9.2:test
+[INFO] BUILD SUCCESS
